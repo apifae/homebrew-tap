@@ -8,23 +8,23 @@ class Apifae < Formula
 
   on_macos do
     on_arm do
-      url "https://apifae.com/dl/0.6.0/apifae-0.6.0-aarch64-apple-darwin.tar.gz"
-      sha256 "b057d8c3a91c3808b85790b5631192a598662f6f25646ffc574bad091011002e"
+      url "https://apifae.com/dl/0.7.0/apifae-0.7.0-aarch64-apple-darwin.tar.gz"
+      sha256 "5a21d705e8a9e961b266adf1251301e994dee6f16781c74e5b7c54b1b291adb3"
     end
     on_intel do
-      url "https://apifae.com/dl/0.6.0/apifae-0.6.0-x86_64-apple-darwin.tar.gz"
-      sha256 "315df23faed00a0552699b4570c9643f67b8054c8a761b593bdc9f3d05ea21ad"
+      url "https://apifae.com/dl/0.7.0/apifae-0.7.0-x86_64-apple-darwin.tar.gz"
+      sha256 "4911a179d2d4842b9c5da83d7d7c7be0539e1a2a25ed42fb79836a7b61d25514"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://apifae.com/dl/0.6.0/apifae-0.6.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "c24995fab8300d963d1f6fdd252dd3057a9a092ed9710bbf7e45c0e3ab3a6fa7"
+      url "https://apifae.com/dl/0.7.0/apifae-0.7.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "f8b4ac674b8cca961df0ad66e05fcd534b45ee6d57339366ffd800f80a7bffed"
     end
     on_intel do
-      url "https://apifae.com/dl/0.6.0/apifae-0.6.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "2e27ee2856ad3f4307b208a65ed0c8af6a86e678c1dd914676ce47ca27486719"
+      url "https://apifae.com/dl/0.7.0/apifae-0.7.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "66d0184924ddf6be83f1f30844bee4d277ae1caee6c4e371e92b59cbce72da9b"
     end
   end
 
